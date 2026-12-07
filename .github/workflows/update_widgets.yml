@@ -7,7 +7,7 @@ on:
     - cron: "0 16 * * 0,3,5,6"
 
       # Montag 06:00 Uhr MEZ (Winter) / 07:00 Uhr MESZ (Sommer)
-    - cron: "0 5 * * 1"
+    - cron: "0 6 * * 1"
   workflow_dispatch:  # Manueller Start per Knopf in GitHub möglich
 
 jobs:
