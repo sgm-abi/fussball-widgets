@@ -771,7 +771,7 @@ print(f"Generiere current_week.html (KW{kw_current}: {kw_start} – {kw_end})")
 current_week_html = build_spiele_html(
     df, kw_start, kw_end,
     titel=f"⚽ KW{kw_current} ({kw_start.strftime('%d.%m.')} – {kw_end.strftime('%d.%m.%y')})",
-    leer_text=f"Keine ungespielten Spiele in KW{kw_current}",
+    leer_text=f"Keine Spiele in KW{kw_current}",
     alle_termine=True,
     only_upcoming=True,
 )
