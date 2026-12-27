@@ -783,11 +783,11 @@ if not winterpause_highlight.empty:
     highlight_title = str(highlight_row["Titel"]).strip()
     highlight_link = str(highlight_row["Link"]).strip()
     highlight_html = f"""
-<div class="aktuelle" style="margin:1em 0;text-align:left;font-size:14px;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif">
+<div style="margin:1em 0;text-align:left;font-size:14px;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif">
   <div {S_TITEL}>Nächste Highlights nach der Winterpause</div>
-  <div style="padding:8px 0;border-bottom:1px solid #e0e0e0">
-    <div style="padding:0 9px;font-weight:600;color:#555">Januar 2027</div>
-    <div style="padding:2px 9px 0"><strong><a href="{highlight_link}" target="_blank" rel="noopener">{highlight_title}</a></strong></div>
+  <div style="display:flex;justify-content:space-between;gap:12px;padding:8px 9px;border-bottom:1px solid #e0e0e0">
+    <div style="flex:0 0 auto;font-weight:600;color:#555">Januar 2027</div>
+    <div style="text-align:right"><strong><a href="{highlight_link}" target="_blank" rel="noopener">{highlight_title}</a></strong></div>
   </div>
 </div>"""
     current_week_html += "\n" + highlight_html
