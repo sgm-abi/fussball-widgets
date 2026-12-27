@@ -1,0 +1,307 @@
+/* ── ABI-Box (inkl. Spieltabellen / .aktuelle) ── */
+.abi-box,
+.abi-box.aktuelle {
+    box-sizing: border-box;
+    background: #eaf2ff;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 18px;
+    box-shadow: 0 4px 16px rgba(17, 89, 175, .16)
+}
+
+.abi-box .abi-box-heading,
+.abi-box .wp-block-group__inner-container>:is(h2, h3, h4, .wp-block-heading):first-child,
+.abi-box :is(h2, h3, h4, .wp-block-heading):first-child {
+    background: #073c91;
+    color: #fff;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.3;
+    padding: 14px 18px;
+    margin: -18px -18px 20px !important;
+    max-width: none !important;
+    border-radius: 0
+}
+
+.abi-box .wp-block-group__inner-container>:last-child,
+.abi-box>:last-child {
+    margin-bottom: 0
+}
+
+.abi-box img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px
+}
+
+.abi-box table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    margin: 0
+}
+
+.abi-box thead th,
+.abi-box thead tr {
+    background-color: #1159af !important;
+    color: #fff !important;
+    text-align: left !important;
+    font-weight: 600;
+    padding: 7px 9px;
+    white-space: nowrap
+}
+
+.abi-box td {
+    padding: 7px 9px
+}
+
+.abi-box a {
+    color: #1159af;
+    text-decoration: none
+}
+
+.abi-box a:hover {
+    text-decoration: underline
+}
+
+.abi-badge-ausw,
+.abi-badge-heim {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 700
+}
+
+.abi-badge-heim {
+    background: #cfe2ff;
+    color: #0c3780
+}
+
+.abi-badge-ausw {
+    background: #fff3cd;
+    color: #856404
+}
+
+@media (max-width: 600px) {
+
+    .abi-box .abi-box-heading,
+    .abi-box .wp-block-group__inner-container>:is(h2, h3, h4, .wp-block-heading):first-child,
+    .abi-box :is(h2, h3, h4, .wp-block-heading):first-child {
+        font-size: 18px;
+        padding: 12px 16px
+    }
+}
+
+/* ── Optionales Raster für .abi-box ── */
+.abi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 20px 28px;
+    align-items: start
+}
+
+/* ── ABI-Rat Karten ── */
+.vereine-grid {
+    margin: 0;
+    gap: 20px
+}
+
+.verein-card {
+    height: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 20px 10px 0;
+    text-align: center;
+    background-color: #f7f5f0;
+    border-radius: 15px;
+    box-shadow: 0 4px 16px rgba(45, 86, 151, .2)
+}
+
+.verein-card :is(p, figure, h2) {
+    margin: 0 !important;
+    padding: 0 !important
+}
+
+.verein-card .verein-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.verein-card .verein-logo img {
+    display: block;
+    width: auto;
+    height: 70px;
+    margin-bottom: 20px !important
+}
+
+.verein-card h2 {
+    margin-bottom: 20px !important
+}
+
+.verein-card .verein-person {
+    margin-bottom: 3px !important;
+    font-size: 15px;
+    font-weight: 600
+}
+
+.verein-card .verein-funktion {
+    margin-bottom: 12px !important;
+    font-size: 14px;
+    color: #555
+}
+
+.verein-card :is(.person img, .person-placeholder) {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin: 0 auto
+}
+
+.verein-card .person img {
+    display: block;
+    object-fit: cover
+}
+
+.verein-card .person-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(17, 89, 175, .12);
+    color: #1159af;
+    font-size: 28px;
+    font-weight: 700
+}
+
+.verein-card .mail-link {
+    margin: 20px 0 6px !important;
+    font-size: 15px
+}
+
+.verein-card .verein-link {
+    font-weight: 500
+}
+
+.verein-card.abstatt {
+    border-top: 8px solid #ff0;
+    background-color: rgba(255, 255, 0, .2)
+}
+
+.verein-card.beilstein {
+    border-top: 8px solid #c51210;
+    background-color: rgba(197, 18, 16, .2)
+}
+
+.verein-card.heinriet {
+    border-top: 8px solid #1159af;
+    background-color: rgba(17, 89, 175, .12)
+}
+
+.verein-card.ilsfeld {
+    border-top: 8px solid #147d14;
+    background-color: rgba(20, 125, 20, .2)
+}
+
+/* ── Wetterleiste ── */
+.abi-weather {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 8px 14px;
+    border-bottom: 1px solid #e5e5e5
+}
+
+.abi-weather-title {
+    white-space: nowrap;
+    font-size: 14px
+}
+
+.abi-weather-days {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    flex: 1;
+    justify-content: space-around
+}
+
+.abi-weather-day {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13px;
+    padding: 0 14px
+}
+
+.abi-weather-day+.abi-weather-day {
+    border-left: 1px solid #ddd
+}
+
+.abi-weather-icon {
+    font-size: 19px
+}
+
+.abi-weather-source {
+    margin-left: auto;
+    font-size: 10px;
+    color: #888;
+    text-decoration: none
+}
+
+/* iPad / Tablet: 3 Tage */
+@media (max-width: 1024px) and (min-width: 601px) {
+    .abi-weather {
+        gap: 12px;
+        padding: 8px 12px;
+        flex-wrap: wrap
+    }
+
+    .abi-weather-day {
+        padding: 0 10px
+    }
+
+    .abi-weather-days> :nth-child(n+4),
+    .abi-weather-day:nth-child(n+4) {
+        display: none !important
+    }
+}
+
+/* Smartphone: 2 Tage */
+@media (max-width: 600px) {
+    .abi-weather {
+        gap: 10px;
+        padding: 8px;
+        flex-wrap: wrap
+    }
+
+    .abi-weather-title {
+        width: 100%
+    }
+
+    .abi-weather-days {
+        justify-content: flex-start
+    }
+
+    .abi-weather-day {
+        padding: 0 10px
+    }
+
+    .abi-weather-days> :nth-child(n+3),
+    .abi-weather-day:nth-child(n+3) {
+        display: none !important
+    }
+
+    .abi-weather-source {
+        display: none
+    }
+}
+
+/* Sehr schmale Displays: 1 Tag */
+@media (max-width: 380px) {
+
+    .abi-weather-days> :nth-child(n+2),
+    .abi-weather-day:nth-child(n+2) {
+        display: none !important
+    }
+}
