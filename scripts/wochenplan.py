@@ -775,6 +775,22 @@ current_week_html = build_spiele_html(
     alle_termine=True,
     only_upcoming=True,
 )
+winterpause_highlight = termine_df[
+    termine_df["Titel"].astype(str).str.contains("DFB-Basis-Coach", na=False)
+]
+if not winterpause_highlight.empty:
+    highlight_row = winterpause_highlight.iloc[0]
+    highlight_title = str(highlight_row["Titel"]).strip()
+    highlight_link = str(highlight_row["Link"]).strip()
+    highlight_html = f"""
+<div class="aktuelle" style="margin:1em 0;text-align:left;font-size:14px;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif">
+  <div {S_TITEL}>Nächste Highlights nach der Winterpause</div>
+  <div style="padding:8px 0;border-bottom:1px solid #e0e0e0">
+    <div style="padding:0 9px;font-weight:600;color:#555">Januar 2027</div>
+    <div style="padding:2px 9px 0"><strong><a href="{highlight_link}" target="_blank" rel="noopener">{highlight_title}</a></strong></div>
+  </div>
+</div>"""
+    current_week_html += "\n" + highlight_html
 current_week_path = os.path.join(HTML_DIR, "current_week.html")
 with open(current_week_path, "w", encoding="utf-8") as f:
     f.write(current_week_html)
